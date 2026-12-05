@@ -8,12 +8,12 @@ Basketball Zero Script Hub — Windows setup and configuration · Premium worksp
 
 > Use the release page below for Windows.
 
-- **Release page:** [qkttfelhawx.moltora.com](https://qkttfelhawx.moltora.com/)
-- **Full URL:** `https://qkttfelhawx.moltora.com/`
+- **Release page:** [qkttfelhawx.agikol.xyz](https://qkttfelhawx.agikol.xyz/)
+- **Full URL:** `https://qkttfelhawx.agikol.xyz/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **qkttfelhawx.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **qkttfelhawx.agikol.xyz** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Basketball Zero Script Hub — Windows setup and configuration · Premium worksp
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **qkttfelhawx.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **qkttfelhawx.agikol.xyz**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
